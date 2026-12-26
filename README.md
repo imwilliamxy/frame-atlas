@@ -12,6 +12,24 @@
 
 收藏保存在当前浏览器。下载整个仓库并解压后，可以直接打开 `index.html` 离线浏览。
 
+## 给 AI Agent 使用
+
+[`frame-atlas` Skill](skills/frame-atlas/SKILL.md) 让 Agent 按题材、材质或画风查找条目，读取色板、参考图链接、通用风格提示词和镜头动态。Skill 和网页使用同一份图鉴数据。查询需要 Python 3.7 或更新版本，文本可离线读取，参考图链接指向 Hailey 的在线图鉴。
+
+使用支持 `gh skill` 的 GitHub CLI，按你使用的 Agent 任选一条安装：
+
+```sh
+# Codex
+gh skill install imwilliamxy/frame-atlas frame-atlas --agent codex --scope user
+
+# Claude Code
+gh skill install imwilliamxy/frame-atlas frame-atlas --agent claude-code --scope user
+```
+
+也可以将整个 `skills/frame-atlas/` 目录复制到 Agent 的 Skill 目录。Codex 使用 `~/.agents/skills/`，Claude Code 使用 `~/.claude/skills/`。
+
+安装后，在 Codex 输入 `$frame-atlas 给雨夜书店推荐两种画风并写图生视频提示词`，或在 Claude Code 输入 `/frame-atlas 给雨夜书店推荐两种画风并写图生视频提示词`。
+
 ## 第二辑新增画风
 
 - [东方青蓝工笔幻想](https://lhlgithub.github.io/frame-atlas/#style-215)　月下荷塘 · 石桥仕女
